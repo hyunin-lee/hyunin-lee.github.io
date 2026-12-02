@@ -5,6 +5,8 @@ title: Talks
 
 ## Invited talks (RSI, multi-agent)
 
+[Talk slides (PDF)]({{ '/assets/RSI_multi_talk_261202.pdf' | relative_url }})
+
 <!-- * [2027.02] Talk on RSI at 645 Ventures -->
 * [2026.12] [Noeri](https://noeri.ai/)
 * [2026.12] UW–Madison (host: Prof. Sharon Li)
