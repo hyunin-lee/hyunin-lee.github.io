@@ -68,6 +68,7 @@ Besides my research, I am interested in AI education 👩🏻‍💻. I co-found
  * [An Orthogonal Alignment Phenomenon in Cross-Attention](https://hyunin-lee.github.io/An-Orthogonal-Alignment-Phenomenon-in-Cross-Attention/)
 
 ### News 
+* [2026.12] Organiziiing [ICLR 2026 workshop](https://m2cworkshop.github.io/index.html) on multi-agent.
 * [2026.11] New paper on LLM post-training: [PRIOR: Pre-Call Reasoning in SFT and Its Influence on Tool-Use Retention under RL](https://arxiv.org/pdf/2611.33648)
 * [2026.10] New paper on RSI & multi-agent system: [Recursive Self-Improvement with Multi-Agent Self-Supervision](https://arxiv.org/abs/2610.12176). Check the [blog](https://pub.sakana.ai/mass/)
 * [2026.07] New paper on RSI & harness optimization : [Recurisve Harness Self-Improvement](https://arxiv.org/abs/2607.15524). Check the [blog](https://hyunin-lee.github.io/Recursive-Harness-Self-Improvement/).
