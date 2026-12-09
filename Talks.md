@@ -8,6 +8,8 @@ title: Talks
 [Talk slides (PDF)]({{ '/assets/RSI_multi_talk_261202.pdf' | relative_url }})
 
 <!-- * [2027.02] Talk on RSI at 645 Ventures -->
+* [2026.12] [Discovery Loop](https://www.discoveryloop.com/)
+* [2026.12] [Google Deepmind](https://deepmind.google/)
 * [2026.12] [Noeri](https://noeri.ai/)
 * [2026.12] KAUST (host: [prof.Jürgen Schmidhuber](https://scholar.google.com/citations?user=gLnCTgIAAAAJ&hl=en)'s group)
 * [2026.12] UW–Madison (host: [Prof. Sharon Li](https://scholar.google.com/citations?hl=en&user=QSTd1oUAAAAJ))
